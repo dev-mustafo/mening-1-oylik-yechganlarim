@@ -1,0 +1,14 @@
+transletr = {
+    'apple' : 'olma',
+    'banana' : 'banan',
+    'grape' : 'uzum',  
+    'orange' : 'apelsin',
+    'watermelon' : 'tarvuz',
+    'peach' : 'shaftoli',
+    'pear' : 'nok',
+    'cherry' : 'gilos',
+    'strawberry' : 'qulupnay',
+    'melon' : 'qovun'
+    ''
+
+}

@@ -1,8 +1,8 @@
 # number = int(input("butun son kiriting: "))
 
 
-# if sonlar % 1 == 0:
-#     print(f"Bu son ikkiga bo'linadi{sonlar // 2}")
+# if number % 1 == 0:
+#     print(f"Bu son ikkiga bo'linadi{numb // 2}")
 
 # if sonlar % 2 == 0:
 #     print(f"Bu son ikkiga bo'linadi{sonlar // 2}")
